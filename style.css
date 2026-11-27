@@ -1,0 +1,13 @@
+.send{
+     background-color: rgb(32, 32, 255);
+     width:300px;
+     height: 40px; 
+     color: white;
+     font-size: 20px;
+     font-weight: bold;
+     border: 0px;
+     border-radius: 10px;
+     margin-top: 100px;
+     margin-left: 100px;
+        
+}
